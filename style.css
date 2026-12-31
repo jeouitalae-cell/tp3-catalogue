@@ -20,3 +20,33 @@ main { max-width: 64rem; margin: 0 auto; padding: 1rem; }
 .carte.rupture { border-color: #c62828; background: #fdf3f3; }
 .prix { font-size: 1.3rem; font-weight: bold; }
 .panier { background: #e8f5ee; border-radius: 0.75rem; padding: 1rem; margin-top: 1rem; }
+h1 { text-align: center; color: #34495e; }
+
+input[type="search"], select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #c9ced6;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: #1d457f;
+  color: #fff;
+  cursor: pointer;
+}
+button:hover { background: #24644a; }
+button:disabled { background: #b5bac2; cursor: not-allowed; }
+
+.carte {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.carte:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+.carte h2 { margin-top: 0; font-size: 1.15rem; }
+.prix { color: #8d8dc9; }
